@@ -1,0 +1,2 @@
+properties
+    sdk.dir=C:\Users\juanj\AppData\Local\Android\Sdk
