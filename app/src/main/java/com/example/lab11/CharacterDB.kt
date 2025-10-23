@@ -6,7 +6,7 @@ object CharacterDb {
     private val characters: List<Character> = listOf(
         Character(
             1,
-            "Rick Sanchez",
+            "Ricardo Sanchez",
             "Alive",
             "Human",
             "Male",
